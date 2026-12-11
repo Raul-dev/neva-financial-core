@@ -17,6 +17,10 @@
 ![License](https://img.shields.io/badge/License-Proprietary-102B46?style=flat-square)
 
 ---
+> **Development Status:** Pre-release.
+> Initial public preview: v0.1.0-preview.
+> Database schemas, deployment packages and container
+> images will be published after acceptance testing.
 
 ## Overview
 
